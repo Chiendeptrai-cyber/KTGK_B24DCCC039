@@ -51,12 +51,12 @@
   font-weight: 500;
 }
 .card-button.read-more {
-  background-color: #007bff;
+  background-color: #2ecf51;
   color: #fff;
 }
 .card-button.delete {
   background-color: #f1f1f1;
-  color: #dc3545;
+  color: #391ca0;
 }
 .card-button.delete:hover {
   background-color: #e0e0e0;
